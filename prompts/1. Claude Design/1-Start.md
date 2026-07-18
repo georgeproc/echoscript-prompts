@@ -6,7 +6,7 @@ Instead of the computer in the center, use the player I attached in the photo. I
 
 Output:
 Create code in HTML and CSS.
-All 4 pages must share the same look so they feel like one product.
+All [4] pages must share the same look so they feel like one product.
 Link the pages together via the navigation so I can click between them.
 
 Animations & interactivity: add animations where they fit naturally. Any clickable element (buttons, links, cards) must show a pointer cursor on hover (cursor: pointer) so it's clear it can be clicked.
