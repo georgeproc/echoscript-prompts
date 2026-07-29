@@ -1,6 +1,6 @@
 # Prompt: Make the website fully responsive
 
-Make the entire website fully responsive for mobile devices.
+Make the entire website fully responsive.
 
 **Breakpoints to use:**
 - sm — 640px
