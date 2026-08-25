@@ -63,8 +63,8 @@ This project follows a strict folder structure. Always respect it:
 - `lib/` — non-UI code: utilities, helper functions, custom hooks, domain types, Zustand stores, and the Supabase clients.
   - `lib/stores/`. Zustand stores for shared/global state (see "State management" above). UI-only types (filters, sort orders, button labels) live alongside the store that uses them.
   - `lib/supabase/`. Supabase client factories and generated DB types.
-    - `client.ts` — browser client (Clerk-authed, via `useSupabaseClient`).
-    - `server.ts` — server client (`createServerSupabaseClient`).
+    - `server.ts` — server client (`createServerSupabaseClient`), `server-only`.
+    - `admin.ts` — service-role client (`createAdminSupabaseClient`), bypasses RLS, `server-only`.
     - `database.types.ts` — generated `Database` types, do not edit by hand.
     - `db/<table>/` — data access, one folder per table:
       - `queries.ts` — reads, `import "server-only"`.
@@ -112,8 +112,8 @@ project-name/
 ├── lib/                          # Utilities, helpers, custom hooks
 │   ├── stores/                   # Zustand stores
 │   ├── supabase/                 # Supabase client factories + generated DB types
-│   │   ├── client.ts             # Browser client (Clerk-authed)
 │   │   ├── server.ts             # Server client
+│   │   ├── admin.ts              # Service-role client — bypasses RLS
 │   │   ├── database.types.ts     # Generated Database types (do not edit)
 │   │   └── db/<table>/           # One folder per table
 │   │       ├── queries.ts        # Reads — import "server-only"
